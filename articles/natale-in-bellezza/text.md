@@ -25,7 +25,7 @@ _di Maria Rosa Sirotti_
 
 **Professional Icon Time Anti Age Face and Eyes Holiday Set - Diego Dalla Palma** un trattamento anti-età con il set viso e contorno occhi Diego Dalla Palma Icon Time. Composto da una crema viso anti-età rivitalizzante e una crema contorno occhi specifica, questo duo nutre la pelle, attenua le rughe sottili e dona un incarnato più levigato e dall'aspetto più giovane.
 
-**Morso - GCDS** è la prima fragranza unisex ideata da Giuliano Calza in collaborazione con il naso Angéline Leporini. Una composizione gourmand che gioca sul contrasto tra note dolci e avvolgenti con sfumature intense e inaspettate: l’apertura rivela accenti di dattero, nocciola tostata e rum, seguiti da un cuore di gelsomino dalle sfumature mielate e ambra. Sul fondo, vaniglia e incenso. Il nome deriva da uno degli elementi di design più riconoscibili di GCDS: il tacco scultoreo ideato dal Direttore Creativo Giuliano Calza.
+**Morso - GCDS** è la prima fragranza unisex di GCDS. **Desire Holding** ne ha firmato lo sviluppo, segnando l'ingresso del brand nel mondo della profumeria, con un piano di espansione che coinvolge Europa, Stati Uniti e Asia. Una composizione gourmand che gioca sul contrasto tra note dolci e avvolgenti con sfumature intense e inaspettate: l’apertura rivela accenti di dattero, nocciola tostata e rum, seguiti da un cuore di gelsomino. Sul fondo, vaniglia e incenso si fondono in una scia calda, sensuale e persistente. Il nome deriva da uno degli elementi di design più riconoscibili di GCDS: il tacco scultoreo ideato dal Direttore Creativo Giuliano Calza.
 
 ![](16.jpg)
 
