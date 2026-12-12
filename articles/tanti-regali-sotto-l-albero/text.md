@@ -35,6 +35,12 @@ _di Maria Rosa Sirotti_
 
 ![](25.jpg)
 
+**Gel Mask - Bioliftan – Biogena** maschera –gel istantanea che svolge una forte azione riparatrice e lenitiva, calmando irritazioni, bruciori, arrossamenti e prurito e risparmiando alla pelle tutte quelle situazioni di stress che ne possono compromettere l’aspetto. Contiene: Sibanid SG: complesso molecolare che protegge la struttura dell’acido ialuronico naturalmente presente nella nostra pelle. Cellule staminali di Centella Asiatica : azione lenitiva, cicatrizzante; GPI (Glicero-Fosfo-inositolo): attivo naturale ricavato dai semi del girasole che svolge un’azione lenitiva immediata.
+
+**Pandoro Gift – Narici Milano** 6 profumi all’interno di un mini stampo per Pandoro. Sì, proprio quello in metallo utilizzato per preparare il tradizionale dolce natalizio italiano, con la sua iconica forma a stella. All’interno, la fragranza Pandoro in edizione limitata, dolce come lo zucchero, in formato travel size (10ml), insieme a 5 mini vaporizzatori (2ml) di alcune delle nostre fragranze più amate (Matcha, Narici n.1, Chai, Panna Cotta e Cristallo), per rendere ancora più profumato il tuo inverno.
+
+![](34.jpg)
+
 **Cosmo II - Baulificio Italiano** design innovativo e di tendenza, dove robustezza e funzionalità si incontrano. La superficie è impreziosita da una particolare texture a rilievo, che dona movimento al design e conferisce al bagaglio un’identità distintiva. I gusci sono in polipropilene, leggeri e resistenti agli urti, le quattro ruote multidirezionali ne facilitano la movimentazione e garantiscono agilità negli spostamenti ed inoltre il carrello traino bitubo garantisce stabilità e maneggevolezza. L'interno, con divisorio, elastici e ferma abiti, assicura un'organizzazione impeccabile. Infine la chiusura a combinazione con TSA integrato completa questo trolley, rendendolo il compagno di viaggio ideale.
 
 **Patmos 4 - Morel** Con le sue linee contemporanee e i volumi decisi, reinterpreta i codici degli occhiali da sole da uomo . Realizzata principalmente in acetato traslucido, cattura la luce e rivela tutta la ricchezza delle sue tonalità. Il doppio ponte conferisce un look particolarmente all'avanguardia. Un'anima in filo metallico grafica è visibile attraverso le aste traslucide, un dettaglio distintivo che mette in mostra la maestria artigianale che si cela dietro il design.
