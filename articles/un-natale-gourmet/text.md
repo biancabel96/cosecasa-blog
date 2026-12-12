@@ -6,7 +6,7 @@ tags: Food & Beverage, Natale, Regali
 
 # Un Natale Gourmet
 
->
+>Proposte per un Buon Natale e per un Natale buono!
 
 _di Maria Rosa Sirotti_
 ![](banner.jpg)
